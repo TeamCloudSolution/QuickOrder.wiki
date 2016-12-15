@@ -26,7 +26,7 @@ La siguiente lista muestra los requerimientos mínimos para el correcto funciona
 
 *       4 Gb. de espacio en disco.
 * 	4 Gb. De Memoria RAM.
-* 	Sistema Operativo: Windows Server 2008.
+* 	Sistema Operativo: Windows 2007.
 * 	Navegador: Google Chrome.
 *       Servidor Web: JBoss 6.0 EAP.
 * 	Base de Datos: Postgres 9.0 en adelante.
