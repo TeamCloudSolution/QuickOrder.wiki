@@ -20,6 +20,34 @@ Este sistema tiene como objetivo realizar pedidos mediante una carta digital.
 
 Antes de la instalación del sistema proceder con la ejecución de la instalación de base de datos Postgres.
 
+## Requerimientos previos de Instalación
+
+La siguiente lista muestra los requerimientos mínimos para el correcto funcionamiento del sistema.
+
+*       4 Gb. de espacio en disco.
+* 	4 Gb. De Memoria RAM.
+* 	Sistema Operativo: Windows Server 2008.
+* 	Navegador: Google Chrome.
+*       Servidor Web: JBoss 6.0 EAP.
+* 	Base de Datos: Postgres 9.0 en adelante.
+
+## Instalación del Sistema	
+### Pasos previos a la instalación
+**hacer referencia para el scrpit**
+
+*       Instalar la base de datos 
+*       Realizar la instalación de JBoss 6.0 EAP en la máquina donde se instalara el sistema.
+
+### Instalación del JBoss
+
+* Descargar el JBoss 6.0 
+* Ingrese a la consola de Windows al directorio de JBoss
+* Directorio bin
+* Ejecutar standalone.bat
+* En un navegador ingresan a: http://localhost:8080 tiene que cargar una pagina básica
+* Agregar un usuario 
+
+
 
 
 
