@@ -34,15 +34,16 @@ La siguiente lista muestra los requerimientos mínimos para el correcto funciona
 *       java 1.6 o java 1.7
 
 ## Instalación del Sistema	
+### Instalación de Postgres 
+* Descargar Postgres [Postgres](http://www.enterprisedb.com/products-services-training/pgdownload#windows)
+* Instalar
+
 ### Pasos previos a la instalación
 **hace referencia para el scrpit**
 *       Crear la BD en postgres con el nombre "heladeria_bambi"
 *       Instalar la base de datos, puede descargar la base de datos del siguiente enlace: [SCRIPT](https://www.dropbox.com/sh/bs9l5yqz788vgo9/AAChBvO0iIVV3rXl_VTDgSLGa?dl=0)
 *       Realizar la instalación de JBoss 6.0 EAP en la máquina donde se instalara el sistema.
 
-### Instalación de Postgres 
-* Descargar Postgres [Postgres](http://www.enterprisedb.com/products-services-training/pgdownload#windows)
-* Instalar
 
 ### Instalación del JBoss
 
