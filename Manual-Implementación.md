@@ -69,7 +69,6 @@ Iniciamos el servidor de JBoss 6EAP por medio de la consola de comandos y ejecut
 Abriendo la consola de administración de Jboss https://IP_SERVER:PUERTO_SERVER/console. Donde la dirección de IP usada, es la IP del servidor donde está instalado  JBoss 6 EAP el puerto es el designado al protocolo http, que por defecto es 8080 si no se ha modificado la configuración del servidor web. 
 
 https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/jboss.JPG
-![imagen](QuickOrder/imagenes/WhatsApp Image 2016-12-15 at 16.24.47.jpeg)
 
 Seleccionar **Administration Console**
 
