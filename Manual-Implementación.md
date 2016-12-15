@@ -1,4 +1,4 @@
-<img src="https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/InicioSesion.JPG">
+
 #  **Sobre este manual**
 ## Introducción
 Este manual describe como hacer la instalación del sistema.
@@ -69,15 +69,15 @@ Esta conexión es necesario para acceso a la base de datos propia del sistema
 Iniciamos el servidor de JBoss 6EAP por medio de la consola de comandos y ejecutando el archivo standalone.sh del directorio ..../bin. Una vez iniciado, ingresamos a la consola administrativa por medio del browser que tengamos instalado.
 Abriendo la consola de administración de Jboss https://IP_SERVER:PUERTO_SERVER/console. Donde la dirección de IP usada, es la IP del servidor donde está instalado  JBoss 6 EAP el puerto es el designado al protocolo http, que por defecto es 8080 si no se ha modificado la configuración del servidor web. 
 
-https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/jboss.JPG
+<img src="https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/jboss.JPG">
 
 Seleccionar **Administration Console**
 
 
-https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/InicioSesion.JPG
+<img src=https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/InicioSesion.JPG>
 
 Ingresar la cuenta para administrar JBoss.
-https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/WhatsApp%20Image%202016-12-15%20at%2016.24.47.jpeg
+<img src=https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/WhatsApp%20Image%202016-12-15%20at%2016.24.47.jpeg>
 
 Seleccionar “Profile” en la pantalla superior derecha y luego en el submenú izquierdo de la pantalla seleccionar “Datasources” y para adicionar un nuevo datasource seleccionar “Add”.
 
