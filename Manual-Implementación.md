@@ -87,22 +87,22 @@ Seleccionar “Profile” en la pantalla superior derecha y luego en el submenú
 *  Name: nombre del Datasource, para este caso será “bambi”.
 *  JNDI Name: nombre del JNDI, inicia con “java:/” seguido del nombre del Datasource, para este caso sería: “java:/bambi”.
 
-**Falta imagen hay q imprimir pantalla**
+<img src=https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/datasource2.jpg>
 
 Seleccionar el driver JDBC que luego de haber sido instalado debe ser como el de la imagen.
 
-**Falta imagen hay q imprimir pantalla**
+<img src=https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/datasouce3.jpg>
 
 Connection URL: La url de conexión que debería ser la ip del servidor donde se encuentra la Base de datos, el puerto de conexión a la BD y el nombre de la BD.
 Username: Nombre del usuario para la conexión a Postgres.
 Password: Contraseña de la cuenta para la conexión a la base de datos
   Para terminar click en “Done”.
 
-**Falta imagen hay q imprimir pantalla**
+<img src=https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/datasource4.jpg>
 
 Seleccionar de la lista de Datasources el nuevo Datasource creado y lo habilitamos con el botón “Enable” de la parte superior derecha de la pantalla.
 
-**Falta imagen hay q imprimir pantalla**
+<img src= >
 
 Confirmar la ventana de confirmación.
 
