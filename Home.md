@@ -1,2 +1,2 @@
-Welcome to the QuickOrder wiki!
+Bienvendio a  QuickOrder wiki!   
 ![](https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/jbossss.jpg)
