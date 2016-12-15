@@ -33,7 +33,7 @@ La siguiente lista muestra los requerimientos mínimos para el correcto funciona
 
 ## Instalación del Sistema	
 ### Pasos previos a la instalación
-**hacer referencia para el scrpit**
+**hace referencia para el scrpit**
 
 *       Instalar la base de datos 
 *       Realizar la instalación de JBoss 6.0 EAP en la máquina donde se instalara el sistema.
@@ -48,17 +48,18 @@ La siguiente lista muestra los requerimientos mínimos para el correcto funciona
 * Ingrese a la consola de Windows al directorio de JBoss 
 * Directorio bin
 * Ejecutar standalone.bat
-* En un navegador ingresan a: http://localhost:8080 tiene que cargar una pagina básica
+* En un navegador ingresar a: http://localhost:8080 la cual tiene que cargar una pagina básica 
+(por defecto el JBoss usara el puerto 8080 si dicho puerto esta ocupado, configurarlo manualmente)
 * Agregar un usuario 
 * Ejecutar add-user.bat
 * Seleccionar a
 * Ingresar usuario y contraseña
 * Presionar enter
-* Confirmación presionan 'y'
+* Confirmación presionar 'y'
 * Se detiene e reinicia el JBoss con standalone.bat
 * Ingresar http://localhost:9990/console
-les va pedir usuario y contraseña
-ingresan del usuario que crearon
+pedira usuario y contraseña
+ingresar al usuario que crearon
 * 
 
 ## Creación de datasources DFP en JBoss 6 EAP
