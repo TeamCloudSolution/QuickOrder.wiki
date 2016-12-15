@@ -102,11 +102,13 @@ Password: Contraseña de la cuenta para la conexión a la base de datos
 
 Seleccionar de la lista de Datasources el nuevo Datasource creado y lo habilitamos con el botón “Enable” de la parte superior derecha de la pantalla.
 
-<img src= >
+<img src=https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/confirm.jpg>
 
 Confirmar la ventana de confirmación.
 
 Debería quedar habilitado como se muestra en la imagen.
+
+
 
 **Falta imagen hay q imprimir pantalla**
 
