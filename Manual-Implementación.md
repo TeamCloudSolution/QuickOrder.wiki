@@ -36,7 +36,7 @@ La siguiente lista muestra los requerimientos mínimos para el correcto funciona
 ### Pasos previos a la instalación
 **hace referencia para el scrpit**
 *       Crear la BD en postgres con el nombre "heladeria_bambi"
-*       Instalar la base de datos [BD](https://www.dropbox.com/sh/bs9l5yqz788vgo9/AAChBvO0iIVV3rXl_VTDgSLGa?dl=0)
+*       Instalar la base de datos [SCRIPT](https://www.dropbox.com/sh/bs9l5yqz788vgo9/AAChBvO0iIVV3rXl_VTDgSLGa?dl=0)
 *       Realizar la instalación de JBoss 6.0 EAP en la máquina donde se instalara el sistema.
 
 ### Instalación de Postgres 
