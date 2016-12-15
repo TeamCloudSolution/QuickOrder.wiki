@@ -1,4 +1,4 @@
-<textarea rows="5">
+<textarea rows="5" cols="10">
 
 CREATE TABLE CATEGORIA ( 
     ID bigint NOT NULL,
@@ -50,6 +50,7 @@ CREATE TABLE FACTURA (
 ;
  
 </textarea>
+
 ***
 ```sql
 CREATE TABLE CATEGORIA ( 
