@@ -1,3 +1,55 @@
+<textarea rows="5">
+
+CREATE TABLE CATEGORIA ( 
+    ID bigint NOT NULL,
+    NOMBRE varchar(100) NOT NULL,
+    DESCRIPCION varchar(500)
+)
+;
+ 
+CREATE TABLE CLIENTE ( 
+    CI bigint NOT NULL,
+    NOMBRE_COMPLETO varchar(500) NOT NULL
+)
+;
+ 
+CREATE TABLE DETALLE_PEDIDO ( 
+    ID_PEDIDO bigint NOT NULL,
+    ID_PRODUCTO bigint NOT NULL,
+    CANTIDAD bigint NOT NULL
+)
+;
+ 
+CREATE TABLE EMPLEADO ( 
+    CI bigint NOT NULL,
+    NOMBRE_COMPLETO varchar(150) NOT NULL,
+    CELULAR varchar(50),
+    CORREO varchar(150) NOT NULL
+)
+;
+ 
+CREATE TABLE EMPRESA ( 
+    ID bigint NOT NULL,
+    NOMBRE varchar(150) NOT NULL,
+    SUCURSAL bigint NOT NULL,
+    DIRECCION varchar(150) NOT NULL,
+    NIT varchar(50) NOT NULL,
+    NRO_AUTORIZACION varchar(50) NOT NULL,
+    COMENTARIO_FACTURA varchar(500)
+)
+;
+ 
+CREATE TABLE FACTURA ( 
+    NRO_FACTURA varchar(150) NOT NULL,
+    COD_CONTROL varchar(50) NOT NULL,
+    TOTAL_PAGAR decimal(10,2) NOT NULL,
+    ID_EMPRESA bigint NOT NULL,
+    ID_PEDIDO bigint NOT NULL,
+    CI_EMPLEADO bigint
+)
+;
+ 
+</textarea>
 ***
 ```sql
 CREATE TABLE CATEGORIA ( 
