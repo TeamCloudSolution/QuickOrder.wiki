@@ -106,12 +106,6 @@ Seleccionar de la lista de Datasources el nuevo Datasource creado y lo habilitam
 
 Confirmar la ventana de confirmación.
 
-Debería quedar habilitado como se muestra en la imagen.
-
-
-
-**Falta imagen hay q imprimir pantalla**
-
 test
 
 Descargar HeladeriaBambiweb.war de github [Proyecto](https://github.com/TeamCloudSolution/QuickOrder)
