@@ -45,7 +45,7 @@ La siguiente lista muestra los requerimientos mínimos para el correcto funciona
 ### Instalación del JBoss
 
 * Descargar el JBoss 6.0 [JBoss](http://blog.arungupta.me/jboss-eap-6-2-is-now-available-rbac-patching-administrative-audit-logging/)
-* Ingrese a la consola de Windows al directorio de JBoss ![](/images/logo.png)
+* Ingrese a la consola de Windows al directorio de JBoss 
 * Directorio bin
 * Ejecutar standalone.bat
 * En un navegador ingresan a: http://localhost:8080 tiene que cargar una pagina básica
@@ -60,6 +60,13 @@ La siguiente lista muestra los requerimientos mínimos para el correcto funciona
 les va pedir usuario y contraseña
 ingresan del usuario que crearon
 * 
+
+## Creación de datasources DFP en JBoss 6 EAP
+Esta conexión es necesario para acceso a la base de datos propia del sistema
+
+Iniciamos el servidor de JBoss 6EAP por medio de la consola de comandos y ejecutando el archivo standalone.sh del directorio ..../bin. Una vez iniciado, ingresamos a la consola administrativa por medio del browser que tengamos instalado.
+
+Abriendo la consola de administración de Jboss https://IP_SERVER:PUERTO_SERVER/console. Donde la dirección de IP usada es la IP del servidor donde está instalado  JBoss 6 EAP el puerto es el designado al protocolo http, que por defecto es 8080 si no se ha modificado la configuración del servidor web. 
 
 
 
