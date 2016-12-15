@@ -1,4 +1,4 @@
-<h1>hola</h1>
+<img src="https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/InicioSesion.JPG">
 #  **Sobre este manual**
 ## Introducción
 Este manual describe como hacer la instalación del sistema.
