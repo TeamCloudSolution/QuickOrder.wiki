@@ -45,7 +45,7 @@ La siguiente lista muestra los requerimientos mínimos para el correcto funciona
 ### Instalación del JBoss
 
 * Descargar el JBoss 6.0 [JBoss](http://blog.arungupta.me/jboss-eap-6-2-is-now-available-rbac-patching-administrative-audit-logging/)
-* Ingrese a la consola de Windows al directorio de JBoss 
+* Ingrese a la consola de Windows al directorio de JBoss ![imagen](![](https://www.dropbox.com/s/ytwt39hmzi46y74/clave.JPG?dl=0))
 * Directorio bin
 * Ejecutar standalone.bat
 * En un navegador ingresar a: http://localhost:8080 la cual tiene que cargar una pagina básica 
