@@ -1,4 +1,38 @@
+<ScrollView
+
+CREATE TABLE CATEGORIA ( 
+    ID bigint NOT NULL,
+    NOMBRE varchar(100) NOT NULL,
+    DESCRIPCION varchar(500)
+)
+;
+ 
+CREATE TABLE CLIENTE ( 
+    CI bigint NOT NULL,
+    NOMBRE_COMPLETO varchar(500) NOT NULL
+)
+;
+ 
+CREATE TABLE DETALLE_PEDIDO ( 
+    ID_PEDIDO bigint NOT NULL,
+    ID_PRODUCTO bigint NOT NULL,
+    CANTIDAD bigint NOT NULL
+)
+;
+ 
+CREATE TABLE EMPLEADO ( 
+    CI bigint NOT NULL,
+    NOMBRE_COMPLETO varchar(150) NOT NULL,
+    CELULAR varchar(50),
+    CORREO varchar(150) NOT NULL
+)
+;
+ </ ScrollView> 
+
+
+
 <textarea rows="5" cols="10">
+
 
 CREATE TABLE CATEGORIA ( 
     ID bigint NOT NULL,
