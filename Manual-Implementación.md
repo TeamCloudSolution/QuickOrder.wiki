@@ -31,6 +31,7 @@ La siguiente lista muestra los requerimientos mínimos para el correcto funciona
 * 	Navegador: Google Chrome.
 *       Servidor Web: JBoss 6.0 EAP.
 * 	Base de Datos: Postgres 9.0 en adelante.
+*       java 1.6 o java 1.7
 
 ## Instalación del Sistema	
 ### Pasos previos a la instalación
