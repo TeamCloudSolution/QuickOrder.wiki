@@ -38,10 +38,14 @@ La siguiente lista muestra los requerimientos mínimos para el correcto funciona
 *       Instalar la base de datos 
 *       Realizar la instalación de JBoss 6.0 EAP en la máquina donde se instalara el sistema.
 
+### Instalación de Postgres 
+* Descargar Postgres [Postgres](https://www.postgresql.org/download/)
+* Instalar
+
 ### Instalación del JBoss
 
 * Descargar el JBoss 6.0 [JBoss](http://blog.arungupta.me/jboss-eap-6-2-is-now-available-rbac-patching-administrative-audit-logging/)
-* Ingrese a la consola de Windows al directorio de JBoss
+* Ingrese a la consola de Windows al directorio de JBoss 
 * Directorio bin
 * Ejecutar standalone.bat
 * En un navegador ingresan a: http://localhost:8080 tiene que cargar una pagina básica
