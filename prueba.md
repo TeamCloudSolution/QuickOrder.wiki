@@ -1,4 +1,5 @@
-<ScrollView
+<HorizontalScrollView
+
 
 CREATE TABLE CATEGORIA ( 
     ID bigint NOT NULL,
