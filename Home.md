@@ -1,2 +1,3 @@
 Welcome to the QuickOrder wiki!
-![](QuickOrder/imagenes/jbossss.jpg)
+![GitHub Logo](QuickOrder/imagenes/jbossss.jpg)
+Format: ![Alt Text](QuickOrder/imagenes/jbossss.jpg)
