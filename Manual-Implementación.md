@@ -79,6 +79,8 @@ https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/WhatsApp%20
 
 Seleccionar “Profile” en la pantalla superior derecha y luego en el submenú izquierdo de la pantalla seleccionar “Datasources” y para adicionar un nuevo datasource seleccionar “Add”.
 
+**Falta una imagen hay q imprimir pantalla**
+
 
 
 
