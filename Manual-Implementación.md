@@ -39,7 +39,7 @@ La siguiente lista muestra los requerimientos mínimos para el correcto funciona
 *       Realizar la instalación de JBoss 6.0 EAP en la máquina donde se instalara el sistema.
 
 ### Instalación de Postgres 
-* Descargar Postgres [Postgres](https://www.postgresql.org/download/)
+* Descargar Postgres [Postgres](http://www.enterprisedb.com/products-services-training/pgdownload#windows)
 * Instalar
 
 ### Instalación del JBoss
