@@ -1,4 +1,4 @@
 Welcome to the QuickOrder wiki!
 
-![GitHub Logo](/imágenes/jbossss.jpg)
+![GitHub Logo](/imagenes/jbossss.jpg)
 Format: ![Alt Text](url)
