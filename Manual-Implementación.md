@@ -74,6 +74,13 @@ Seleccionar **Administration Console**
 
 https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/InicioSesion.JPG
 
+Ingresar la cuenta para administrar JBoss.
+https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/WhatsApp%20Image%202016-12-15%20at%2016.24.47.jpeg
+
+Seleccionar “Profile” en la pantalla superior derecha y luego en el submenú izquierdo de la pantalla seleccionar “Datasources” y para adicionar un nuevo datasource seleccionar “Add”.
+
+
+
 
 
 
