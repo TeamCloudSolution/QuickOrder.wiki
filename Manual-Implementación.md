@@ -73,7 +73,6 @@ Abriendo la consola de administración de Jboss https://IP_SERVER:PUERTO_SERVER/
 
 Seleccionar **Administration Console**
 
-
 <img src=https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/InicioSesion.JPG>
 
 Ingresar la cuenta para administrar JBoss.
