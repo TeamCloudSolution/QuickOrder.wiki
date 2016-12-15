@@ -108,6 +108,15 @@ Debería quedar habilitado como se muestra en la imagen.
 
 **Falta imagen hay q imprimir pantalla**
 
+test
+
+Descargar HeladeriaBambiweb.war de github [Proyecto](https://github.com/TeamCloudSolution/QuickOrder)
+
+Copiar el archivo war al directorio de JBoss /standalone/deployments
+
+Reiniciar el servidor ejecutando el archivo standalone.bat
+
+
 
 
 
