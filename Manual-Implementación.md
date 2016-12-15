@@ -55,6 +55,8 @@ La siguiente lista muestra los requerimientos mínimos para el correcto funciona
 * Ejecutar add-user.bat
 * Seleccionar a
 * Ingresar usuario y contraseña
+![](https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/usuario.JPG)
+
 * Presionar enter
 * Confirmación presionar 'y'
 * Se detiene e reinicia el JBoss con standalone.bat
