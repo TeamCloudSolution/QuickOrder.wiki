@@ -46,6 +46,16 @@ La siguiente lista muestra los requerimientos mínimos para el correcto funciona
 * Ejecutar standalone.bat
 * En un navegador ingresan a: http://localhost:8080 tiene que cargar una pagina básica
 * Agregar un usuario 
+* Ejecutar add-user.bat
+* Seleccionar a
+* Ingresar usuario y contraseña
+* Presionar enter
+* Confirmación presionan 'y'
+* Se detiene e reinicia el JBoss con standalone.bat
+* Ingresar http://localhost:9990/console
+les va pedir usuario y contraseña
+ingresan del usuario que crearon
+* 
 
 
 
