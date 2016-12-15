@@ -95,6 +95,17 @@ Username: Nombre del usuario para la conexión a Postgres.
 Password: Contraseña de la cuenta para la conexión a la base de datos
   Para terminar click en “Done”.
 
+**Falta imagen hay q imprimir pantalla**
+
+Seleccionar de la lista de Datasources el nuevo Datasource creado y lo habilitamos con el botón “Enable” de la parte superior derecha de la pantalla.
+
+**Falta imagen hay q imprimir pantalla**
+
+Confirmar la ventana de confirmación.
+
+Debería quedar habilitado como se muestra en la imagen.
+
+**Falta imagen hay q imprimir pantalla**
 
 
 
