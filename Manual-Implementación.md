@@ -1,3 +1,4 @@
+<h1>hola</h1>
 #  **Sobre este manual**
 ## Introducción
 Este manual describe como hacer la instalación del sistema.
