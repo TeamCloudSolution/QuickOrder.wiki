@@ -49,8 +49,7 @@ enlace para descargarlo: [PostgresSQL ](http://www.enterprisedb.com/products-ser
 ### Instalación del JBoss
 
 * Instalar JBoss 6.2, puede descargar JBoss 6.2 del siguiente enlace: [JBoss](http://blog.arungupta.me/jboss-eap-6-2-is-now-available-rbac-patching-administrative-audit-logging/)
-* Ingrese a la consola de Windows al directorio de JBoss 
-* Directorio bin
+* Ingrese a la consola de Windows al directorio de JBoss/bin/ 
 * Ejecutar standalone.bat
 * En un navegador ingresar a: http://localhost:8080 la cual tiene que cargar una pagina básica 
 (por defecto el JBoss usara el puerto 8080 si dicho puerto esta ocupado, configurarlo manualmente)
