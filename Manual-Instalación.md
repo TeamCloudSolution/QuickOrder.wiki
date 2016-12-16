@@ -72,7 +72,7 @@ pedira usuario y contraseña
 ingresar al usuario que crearon
 <img src="https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/9.jpg">
 
-## Creación de datasources DFP en JBoss 6.2 EAP
+## Creación de datasources en JBoss 6.2 EAP
 Esta conexión es necesario para acceso a la base de datos propia del sistema
 
 Iniciamos el servidor de JBoss 6.2 EAP por medio de la consola de comandos y ejecutando el archivo standalone.sh del directorio ..../bin. Una vez iniciado, ingresamos a la consola administrativa por medio del browser que tengamos instalado.
