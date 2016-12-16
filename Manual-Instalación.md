@@ -69,7 +69,6 @@ enlace para descargarlo: [PostgreSQL ](http://www.enterprisedb.com/products-serv
 * Ingresar http://localhost:9990/console
 pedira usuario y contraseña
 ingresar al usuario que crearon
-* 
 
 ## Creación de datasources DFP en JBoss 6.2 EAP
 Esta conexión es necesario para acceso a la base de datos propia del sistema
