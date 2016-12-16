@@ -40,7 +40,7 @@ La siguiente lista muestra los requerimientos mínimos para el correcto funciona
 enlace para descargarlo: [PostgreSQL ](http://www.enterprisedb.com/products-services-training/pgdownload#windows)
 
 ### Pasos previos a la instalación
-**hace referencia para el scrpit**
+
 *       Crear la BD en PostgreSQL con el nombre "heladeria_bambi"
 *       Instalar la base de datos, puede descargar la base de datos del siguiente enlace: [SCRIPT](https://www.dropbox.com/sh/bs9l5yqz788vgo9/AAChBvO0iIVV3rXl_VTDgSLGa?dl=0)
 *       Realizar la instalación de JBoss 6.0 EAP en la máquina donde se instalara el sistema.
@@ -48,7 +48,7 @@ enlace para descargarlo: [PostgreSQL ](http://www.enterprisedb.com/products-serv
 
 ### Instalación del JBoss
 
-* Instalar JBoss 6.2, puede descargar JBoss 6.2 del siguiente enlace: [JBoss](http://blog.arungupta.me/jboss-eap-6-2-is-now-available-rbac-patching-administrative-audit-logging/)
+* Instalar JBoss 6.2, puede descargar JBoss 6.2 del siguiente enlace: https://goo.gl/Re2BRB
 * Ingrese a la consola de Windows al directorio de JBoss/bin/ 
 * Ejecutar standalone.bat
 <img src="https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/7.jpg">
