@@ -146,7 +146,7 @@ Aparecerá automáticamente otro archivo con el mismo nombre y un subfijo".deplo
 
 <img src="https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/10.jpg">
 
-*Para probar que el sistema funciona correctamente ingresar a la URL **http://localhost:8080/HeladeriaBambiWeb/**
+Para probar que el sistema funciona correctamente ingresar a la URL **http://localhost:8080/HeladeriaBambiWeb/**
 
 <img src="https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/13.jpg">
 
