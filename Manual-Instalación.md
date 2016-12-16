@@ -131,8 +131,10 @@ Seleccionar de la lista de Datasources el nuevo Datasource creado y lo habilitam
 Confirmar la ventana de confirmación.
 
 ### Probando conexión a la base de datos 
-Seleccionar el datasource creado,click en la pestaña conection y click en el boton test conection, se desplegara un mensaje de conexión exitosa
+*Seleccionar el datasource creado,click en la pestaña conection y click en el boton test conection
+<img src="https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/12.jpg">
 
+* Se desplegara un mensaje de conexión exitosa
 <img src="https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/11.jpg">
  
 Descargar HeladeriaBambiweb.war de github [Proyecto]( https://github.com/TeamCloudSolution/QuickOrder/tree/master)
