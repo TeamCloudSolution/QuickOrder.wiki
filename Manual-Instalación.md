@@ -60,17 +60,25 @@ enlace para descargarlo: [PostgreSQL ](http://www.enterprisedb.com/products-serv
 * Ingrese a la consola de Windows al directorio de JBoss/bin/ 
 * Ejecutar standalone.bat
 Al hacer esto, se ejecuta la consola del server donde veremos todos los logs que se empiezan a generar, informándonos del proceso de despliegue, aquí veremos como todo se ejecuta correctamente o si existen errores.
+
 <img src="https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/7.jpg">
-* En estos momentos con el servidor arriba, podemos verificar la pagina de administración del JBoss, para eso ingresamos en un navegador al  http://localhost:8080  (8080 es el puerto por defecto del servidor, si queremos puede ser modificado) 
+
+* En estos momentos con el servidor arriba, podemos verificar la pagina de administración del JBoss, para eso ingresamos en un navegador al  http://localhost:8080  (8080 es el puerto por defecto del servidor, si queremos puede ser modificado)
+ 
 <img src="https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/8.jpg">
+
 * Como vemos se carga la página de administración del servidor, allí encontramos diferentes enlaces útiles como wikis, foros, documentación entre otros.
+
 ## Agregar un usuario 
+
 * Para finalizar el despliegue del servidor, volvemos a la consola del JBoss y simplemente damos un **Ctrl+C** (Aunque también podemos cerrar la ventana, pero tal vez en ocasiones queden procesos activos) 
 * Vemos como se nos pregunta si deseamos terminar con el proceso, indicamos **s** y la consola se cierra, y con ello los procesos que estemos ejecutando.
 * Ejecutar add-user.bat
 * Seleccionar la opción (a)
 * Ingresar usuario y contraseña
+
 ![](https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/usuario.JPG)
+
 * Presionar enter
 * Confirmar la creación del usuario presionando 'y' y luego confirmar los roles presionado nuevamente'y'
 * Para finalizar la creación de usuario presione cualquier letra
