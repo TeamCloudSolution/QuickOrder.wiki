@@ -94,7 +94,7 @@ Esta conexión es necesario para acceso a la base de datos propia del sistema
 Iniciamos el servidor de JBoss 6.2 EAP por medio de la consola de comandos y ejecutando el archivo standalone.sh del directorio ..../bin. Una vez iniciado, ingresamos a la consola administrativa por medio del browser que tengamos instalado.
 Abriendo la consola de administración de Jboss https://IP_SERVER:PUERTO_SERVER/console. Donde la dirección de IP usada, es la IP del servidor donde está instalado  JBoss 6.2 EAP el puerto es el designado al protocolo http, que por defecto es 8080 si no se ha modificado la configuración del servidor web. 
 
-<img src="https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/jboss.JPG">
+<img src="https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/jboss.JPG" WIDTH=178 HEIGHT=180 ALT>
 
 Seleccionar **Administration Console**
 
