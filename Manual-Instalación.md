@@ -54,7 +54,9 @@ enlace para descargarlo: [PostgreSQL ](http://www.enterprisedb.com/products-serv
   esta presenta diferencias con la que estamos trabajando).
 * Una vez realizada la descarga tenemos que definir la ruta donde queremos almacenar nuestro servidor.
 * Descomprimimos el archivo en el directorio que vamos a usar como referencia. (lo mas recomendable descomprimir en la raíz del C:/)
+
 **Despliegue del Servidor**
+
 * Ingrese a la consola de Windows al directorio de JBoss/bin/ 
 * Ejecutar standalone.bat
 Al hacer esto, se ejecuta la consola del server donde veremos todos los logs que se empiezan a generar, informándonos del proceso de despliegue, aquí veremos como todo se ejecuta correctamente o si existen errores.
