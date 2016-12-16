@@ -51,10 +51,14 @@ enlace para descargarlo: [PostgreSQL ](http://www.enterprisedb.com/products-serv
 * Instalar JBoss 6.2, puede descargar JBoss 6.2 del siguiente enlace: [JBoss](http://blog.arungupta.me/jboss-eap-6-2-is-now-available-rbac-patching-administrative-audit-logging/)
 * Ingrese a la consola de Windows al directorio de JBoss/bin/ 
 * Ejecutar standalone.bat
+<img src="https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/7.jpg">
 * En un navegador ingresar a: http://localhost:8080 la cual tiene que cargar una pagina básica 
 (por defecto el JBoss usara el puerto 8080 si dicho puerto esta ocupado, configurarlo manualmente)
-* Detener el standalone Ctrl+c confirmando con la 's'
-* Agregar un usuario 
+<img src="https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/8.jpg">
+
+## Agregar un usuario 
+
+* Detener el standalone presionando Ctrl+c confirmando con la 's'
 * Ejecutar add-user.bat
 * Seleccionar a
 * Ingresar usuario y contraseña
