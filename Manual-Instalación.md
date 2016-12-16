@@ -105,7 +105,7 @@ Ingresar la cuenta para administrar JBoss.
 
 Seleccionar “Profile” en la pantalla superior derecha y luego en el submenú izquierdo de la pantalla seleccionar “Datasources” y para adicionar un nuevo datasource seleccionar “Add”.
 
-<img src=https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/datasource1.jpg height="100" width="100">
+<img src=https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/datasource1.jpg height="150" width="150">
 
 *  Name: nombre del Datasource, para este caso será “bambi”.
 *  JNDI Name: nombre del JNDI, inicia con “java:/” seguido del nombre del Datasource, para este caso sería: “java:/bambi”.
