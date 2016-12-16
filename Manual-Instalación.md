@@ -42,23 +42,29 @@ enlace para descargarlo: [PostgreSQL ](http://www.enterprisedb.com/products-serv
 ### Pasos previos a la instalación
 
 *       Crear la BD en PostgreSQL con el nombre "heladeria_bambi"
-*       Instalar la base de datos, puede descargar la base de datos del siguiente enlace: [SCRIPT](https://www.dropbox.com/sh/bs9l5yqz788vgo9/AAChBvO0iIVV3rXl_VTDgSLGa?dl=0)
-*       Realizar la instalación de JBoss 6.0 EAP en la máquina donde se instalara el sistema.
+*       Instalar la base de datos, puede descargar la base de datos del siguiente enlace: [Descargar Script aquí](https://goo.gl/l2RGGg)
+*       Realizar la instalación de JBoss 6.0 EAP en la máquina donde se instalará el sistema.
 
 
 ### Instalación del JBoss
 
-* Instalar JBoss 6.2, puede descargar JBoss 6.2 del siguiente enlace: https://goo.gl/Re2BRB
+* Para la descarga del servidor JBoss 6.2 ingresamos al siguiente enlace : [Descargar JBoss-eap_6.2.zip aquí]
+ (https://www.dropbox.com/s/920991rav9xv76p/jbosseap_6.2.zip?dl=0) 
+ (Actualmente en la [pagina oficial](http://jbossas.jboss.org/downloads/) se puede encontrar la version 7 JBoss,
+  esta presenta diferencias con la que estamos trabajando).
+* Una vez realizada la descarga tenemos que definir la ruta donde queremos almacenar nuestro servidor.
+* Descomprimimos el archivo en el directorio que vamos a usar como referencia. (lo mas recomendable descomprimir en la raíz del C:/)
+**Despliegue del Servidor**
 * Ingrese a la consola de Windows al directorio de JBoss/bin/ 
 * Ejecutar standalone.bat
+Al hacer esto, se ejecuta la consola del server donde veremos todos los logs que se empiezan a generar, informándonos del proceso de despliegue, aquí veremos como todo se ejecuta correctamente o si existen errores.
 <img src="https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/7.jpg">
-* En un navegador ingresar a: http://localhost:8080 la cual tiene que cargar una pagina básica 
-(por defecto el JBoss usara el puerto 8080 si dicho puerto esta ocupado, configurarlo manualmente)
+* En estos momentos con el servidor arriba, podemos verificar la pagina de administración del JBoss, para eso ingresamos en un navegador al  http://localhost:8080  (8080 es el puerto por defecto del servidor, si queremos puede ser modificado) 
 <img src="https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/8.jpg">
-
+* Como vemos se carga la página de administración del servidor, allí encontramos diferentes enlaces útiles como wikis, foros, documentación entre otros.
 ## Agregar un usuario 
-
-* Detener el standalone presionando Ctrl+c confirmando con la 's'
+* Para finalizar el despliegue del servidor, volvemos a la consola del JBoss y simplemente damos un **Ctrl+C** (Aunque también podemos cerrar la ventana, pero tal vez en ocasiones queden procesos activos) 
+* Vemos como se nos pregunta si deseamos terminar con el proceso, indicamos **s** y la consola se cierra, y con ello los procesos que estemos ejecutando.
 * Ejecutar add-user.bat
 * Seleccionar la opción (a)
 * Ingresar usuario y contraseña
