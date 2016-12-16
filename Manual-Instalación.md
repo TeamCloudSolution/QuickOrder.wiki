@@ -130,16 +130,22 @@ Seleccionar de la lista de Datasources el nuevo Datasource creado y lo habilitam
 
 Confirmar la ventana de confirmación.
 
-**Probando conexión a la base de datos **
+### Probando conexión a la base de datos 
 Seleccionar el datasource creado,click en la pestaña conection y click en el boton test conection, se desplegara un mensaje de conexión exitosa
+
+<img src="https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/11.jpg">
  
 Descargar HeladeriaBambiweb.war de github [Proyecto]( https://github.com/TeamCloudSolution/QuickOrder/tree/master)
 
 <img src="https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/3.jpg">
 
 Copiar el archivo war al directorio de JBoss /standalone/deployments
+Aparecerá automáticamente otro archivo con el mismo nombre y un subfijo".deployed" para probar que el sistema funciona correctamente ingresar a la URL **http://localhost:8080/HeladeriaBambiWeb/**
 
-Aparecera automaticamente otro archivo con el mismo nombre y un subfijo".deployed" para probar que el sistema funciona correctamente ingresar a la URL **http://localhost:8080/HeladeriaBambiWeb/**
+<img src="https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/10.jpg">
+
+<img src="https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/13.jpg">
+
 
 
 
