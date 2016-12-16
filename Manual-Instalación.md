@@ -100,8 +100,8 @@ Seleccionar el driver JDBC que luego de haber sido instalado debe ser como el de
 
 <img src=https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/datasouce3.jpg>
 
-Connection URL: La url de conexión que debería ser la ip del servidor donde se encuentra la Base de datos, el puerto de conexión a la BD y el nombre de la BD.
-Username: Nombre del usuario para la conexión a Postgres.
+Connection URL: La url de conexión que debería ser la ip del servidor donde se encuentra la Base de datos, el puerto de conexión a la BD y el nombre de la BD.Ejemplo: jdbc:postgresql://127.0.0.1:5432/heladeria_bambi 
+Username: Nombre del usuario para la conexión a PostgreSQL.
 Password: Contraseña de la cuenta para la conexión a la base de datos
   Para terminar click en “Done”.
 
