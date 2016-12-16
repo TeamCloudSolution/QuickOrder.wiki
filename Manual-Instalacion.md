@@ -37,7 +37,7 @@ La siguiente lista muestra los requerimientos mínimos para el correcto funciona
 ### Instalación de PostgresSQL 
 * Si no cuenta con este Gestor de Base de Datos puede ingresar al siguiente 
 enlace para descargarlo: [PostgresSQL ](http://www.enterprisedb.com/products-services-training/pgdownload#windows)
-* Instalar
+
 
 ### Pasos previos a la instalación
 **hace referencia para el scrpit**
@@ -48,7 +48,7 @@ enlace para descargarlo: [PostgresSQL ](http://www.enterprisedb.com/products-ser
 
 ### Instalación del JBoss
 
-* Descargar el JBoss 6.2 [JBoss](http://blog.arungupta.me/jboss-eap-6-2-is-now-available-rbac-patching-administrative-audit-logging/)
+* Instalar JBoss 6.2, puede descargar JBoss 6.2 del siguiente enlace: [JBoss](http://blog.arungupta.me/jboss-eap-6-2-is-now-available-rbac-patching-administrative-audit-logging/)
 * Ingrese a la consola de Windows al directorio de JBoss 
 * Directorio bin
 * Ejecutar standalone.bat
