@@ -142,9 +142,11 @@ Descargar HeladeriaBambiweb.war de github [Proyecto]( https://github.com/TeamClo
 <img src="https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/3.jpg">
 
 Copiar el archivo war al directorio de JBoss /standalone/deployments
-Aparecerá automáticamente otro archivo con el mismo nombre y un subfijo".deployed" para probar que el sistema funciona correctamente ingresar a la URL **http://localhost:8080/HeladeriaBambiWeb/**
+Aparecerá automáticamente otro archivo con el mismo nombre y un subfijo".deployed" 
 
 <img src="https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/10.jpg">
+
+*Para probar que el sistema funciona correctamente ingresar a la URL **http://localhost:8080/HeladeriaBambiWeb/**
 
 <img src="https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/13.jpg">
 
