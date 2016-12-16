@@ -117,8 +117,7 @@ Confirmar la ventana de confirmación.
 **Probando conexión a la base de datos **
 Seleccionar el datasource creado,click en la pestaña conection y click en el boton test conection, se desplegara un mensaje de conexión exitosa
  
-
-Descargar HeladeriaBambiweb.war de github [Proyecto](https://github.com/TeamCloudSolution/QuickOrder)
+Descargar HeladeriaBambiweb.war de github [Proyecto]( https://github.com/TeamCloudSolution/QuickOrder/tree/master)
 
 <img src="https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/3.jpg">
 
