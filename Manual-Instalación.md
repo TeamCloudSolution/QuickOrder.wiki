@@ -15,6 +15,7 @@ Rev.|	Fecha	     |   Autor	              |  Descripción
 
 # Overview del Sistema
 ## Introducción
+
 Este sistema tiene como objetivo realizar pedidos mediante una carta digital.
 
 ## Condiciones previas
@@ -30,18 +31,17 @@ La siguiente lista muestra los requerimientos mínimos para el correcto funciona
 * 	Sistema Operativo: Windows 2007.
 * 	Navegador: Google Chrome.
 *       Servidor Web: JBoss 6.2 EAP.
-* 	Base de Datos: PostgresSQL 9.0 en adelante.
+* 	Base de Datos: PostgreSQL 9.0 en adelante.
 *       java 1.6 o java 1.7
 
 ## Instalación del Sistema	
-### Instalación de PostgresSQL 
+### Instalación de PostgreSQL 
 * Si no cuenta con este Gestor de Base de Datos puede ingresar al siguiente 
-enlace para descargarlo: [PostgresSQL ](http://www.enterprisedb.com/products-services-training/pgdownload#windows)
-
+enlace para descargarlo: [PostgreSQL ](http://www.enterprisedb.com/products-services-training/pgdownload#windows)
 
 ### Pasos previos a la instalación
 **hace referencia para el scrpit**
-*       Crear la BD en PostgresSQL con el nombre "heladeria_bambi"
+*       Crear la BD en PostgreSQL con el nombre "heladeria_bambi"
 *       Instalar la base de datos, puede descargar la base de datos del siguiente enlace: [SCRIPT](https://www.dropbox.com/sh/bs9l5yqz788vgo9/AAChBvO0iIVV3rXl_VTDgSLGa?dl=0)
 *       Realizar la instalación de JBoss 6.0 EAP en la máquina donde se instalara el sistema.
 
@@ -53,6 +53,7 @@ enlace para descargarlo: [PostgresSQL ](http://www.enterprisedb.com/products-ser
 * Ejecutar standalone.bat
 * En un navegador ingresar a: http://localhost:8080 la cual tiene que cargar una pagina básica 
 (por defecto el JBoss usara el puerto 8080 si dicho puerto esta ocupado, configurarlo manualmente)
+* Detener el standalone Ctrl+c confirmando con la 's'
 * Agregar un usuario 
 * Ejecutar add-user.bat
 * Seleccionar a
