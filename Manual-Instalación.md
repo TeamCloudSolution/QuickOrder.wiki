@@ -110,13 +110,17 @@ Password: Contraseña de la cuenta para la conexión a la base de datos
 
 Seleccionar de la lista de Datasources el nuevo Datasource creado y lo habilitamos con el botón “Enable” de la parte superior derecha de la pantalla.
 
-<img src=https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/confirm.jpg>
+<img src="https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/confirm.jpg">
 
 Confirmar la ventana de confirmación.
 
-test
+**Probando conexión a la base de datos **
+Seleccionar el datasource creado,click en la pestaña conection y click en el boton test conection, se desplegara un mensaje de conexión exitosa
+ 
 
 Descargar HeladeriaBambiweb.war de github [Proyecto](https://github.com/TeamCloudSolution/QuickOrder)
+
+<img src="https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/3.jpg">
 
 Copiar el archivo war al directorio de JBoss /standalone/deployments
 
