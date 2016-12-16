@@ -60,10 +60,9 @@ enlace para descargarlo: [PostgreSQL ](http://www.enterprisedb.com/products-serv
 
 * Detener el standalone presionando Ctrl+c confirmando con la 's'
 * Ejecutar add-user.bat
-* Seleccionar a
+* Seleccionar la opción (a)
 * Ingresar usuario y contraseña
 ![](https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/usuario.JPG)
-
 * Presionar enter
 * Confirmación presionar 'y'
 * Se detiene e reinicia el JBoss con standalone.bat
