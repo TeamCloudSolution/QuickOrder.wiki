@@ -64,8 +64,9 @@ enlace para descargarlo: [PostgreSQL ](http://www.enterprisedb.com/products-serv
 * Ingresar usuario y contraseña
 ![](https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/usuario.JPG)
 * Presionar enter
-* Confirmación presionar 'y'
-* Se detiene e reinicia el JBoss con standalone.bat
+* Confirmar la creación del usuario presionando 'y' y luego confirmar los roles presionado nuevamente'y'
+* Para finalizar la creación de usuario presione cualquier letra
+* Se inicia el JBoss ejecutando standalone.bat
 * Ingresar http://localhost:9990/console
 pedira usuario y contraseña
 ingresar al usuario que crearon
