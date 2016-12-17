@@ -1,5 +1,6 @@
 <HorizontalScrollView
 
+# Base de datos solo tablas 
 
 CREATE TABLE CATEGORIA ( 
     ID bigint NOT NULL,
