@@ -33,7 +33,7 @@ La siguiente lista muestra los requerimientos mínimos para el correcto funciona
 * 	Navegador: Google Chrome.
 *       Servidor Web: JBoss 6.2 EAP.
 * 	Base de Datos: PostgreSQL 9.0 en adelante.
-*       java 1.6 o java 1.7
+*       JDK (java 1.6 o java 1.7)
 
 ## Instalación del Sistema	
 ### Instalación de PostgreSQL 
@@ -150,9 +150,6 @@ Aparecerá automáticamente otro archivo con el mismo nombre y un subfijo".deplo
 Para probar que el sistema funciona correctamente ingresar a la URL **http://localhost:8080/HeladeriaBambiWeb/**
 
 <img src="https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/13.jpg">
-
-**Instalar eclipse **
-Agregar la liberira de JBoss
 
 
 
