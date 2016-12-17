@@ -1,1 +1,1 @@
-Cloud Solutions                                                                                Versión del documento 1.0
+Cloud Solutions                        Versión del documento 1.0
