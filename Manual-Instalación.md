@@ -42,7 +42,7 @@ enlace para descargarlo: [PostgreSQL ](http://www.enterprisedb.com/products-serv
 ### Pasos previos a la instalación
 
 *       Crear la BD en PostgreSQL con el nombre "heladeria_bambi"
-*       Instalar la base de datos, puede descargar la base de datos del siguiente enlace: [Descargar Script aquí](https://goo.gl/l2RGGg)
+*       Instalar la base de datos, puede descargar la base de datos del siguiente enlace: [[Descargar Script aquí](https://github.com/TeamCloudSolution/QuickOrder/tree/script)]//(https://goo.gl/l2RGGg) 
 *       Realizar la instalación de JBoss 6.0 EAP en la máquina donde se instalará el sistema.
 
 
