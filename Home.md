@@ -1,4 +1,4 @@
-Bienvendio a  QuickOrder wiki!   
+Bienvendio! 
 ![](https://github.com/TeamCloudSolution/QuickOrder/blob/gh-pages/images/logooooo.JPG)
 
 
