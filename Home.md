@@ -1,5 +1,5 @@
 Bienvendio a  QuickOrder wiki!   
-![](https://github.com/TeamCloudSolution/QuickOrder/blob/master/imagenes/jbossss.jpg)
+![](https://github.com/TeamCloudSolution/QuickOrder/blob/gh-pages/images/logooooo.JPG)
 
 
-DESCARGAR BASE DE DATOS https://goo.gl/l2RGGg
+
