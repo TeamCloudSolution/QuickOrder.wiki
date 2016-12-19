@@ -1,1 +1,0 @@
-aplicación movil
