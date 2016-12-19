@@ -12,7 +12,6 @@ Rev.|	Fecha	     |   Autor	              |  Descripción
 ----|   ------------ |   ------------         |  ------------ 
 1.0 |	15/12/2016   |	Andrea Carranza Daza  |	Manual de instalación
 1.0 |	15/12/2016   |	Ely Condori Guevara   |	Manual de instalación
-1.1 |   17/12/2016   |  jerry                 | Manual de instalación
 
 # Overview del Sistema
 ## Introducción
